@@ -1,0 +1,16 @@
+/* Reset root and body constraints so your layout can span full screen */
+:root {
+  width: 100%;
+}
+
+html, body, #root {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+*, *::before, *::after {
+  box-sizing: inherit;
+}
